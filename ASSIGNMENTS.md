@@ -49,7 +49,7 @@ Short, written, closed-everything, at the start of class, roughly every other we
 | Midterm take-home due | Wed Oct 14, Noon |
 | Capstone topic chosen with GN | by Tue Oct 20 |
 | Capstone notebook and recorded video due | Mon Dec 7, Noon |
-| Capstone lightning talks, first ten (4 min, work in progress is fine; share your screen on the class Zoom) | Thu Dec 3, in class |
+| Capstone lightning talks, first nine (4 min, work in progress is fine; share your screen on the class Zoom) | Thu Dec 3, in class |
 | Capstone lightning talks, remaining nine | Tue Dec 8, class on Zoom (go.illinois.edu/gsn) |
 | Final take-home posted | Wed Dec 9 |
 | Final take-home due | Tue Dec 15, Noon |
